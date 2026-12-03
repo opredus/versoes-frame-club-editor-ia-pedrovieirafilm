@@ -1,8 +1,9 @@
 {
-  "versao": "1.0.0",
-  "data": "2026-11-18",
+  "versao": "1.1.0",
+  "data": "2026-12-02",
   "novidades": [
-    "Primeira versão do kit."
+    "Para quem grava sozinho: o editor escolhe a melhor tomada quando você repete uma frase (em geral a última completa e sem erro).",
+    "O mapa de falas mostra quantas tomadas havia e por que cada uma foi escolhida."
   ],
   "onde_baixar": "Na área de membros da Kiwify, na aula 'Downloads do kit'.",
   "link": "",
